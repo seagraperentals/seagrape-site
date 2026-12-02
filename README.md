@@ -38,7 +38,7 @@ Then open http://localhost:8000/.
 
 ## Worker tests
 
-Node 18 or later, no dependencies:
+Node 24 (see `.node-version`; Node 18 still works), no dependencies. GitHub Actions runs them on every pull request and push (`.github/workflows/worker.yml`):
 ```
 cd worker && node --test
 ```
